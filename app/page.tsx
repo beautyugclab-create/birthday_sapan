@@ -751,7 +751,7 @@ you exist 💖
 </h1>
 
 
-          <p className="text-lg text-pink-300 mt-8 mb-12">Always your friend 🫶</p>
+          <p className="text-lg text-pink-300 mt-8 mb-12">Hope i'll be as special for you like you are for me🫶</p>
 
           <div className="flex gap-4 justify-center flex-wrap">
             <button
