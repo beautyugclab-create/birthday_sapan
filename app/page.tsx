@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from 'react';
 
+import { useMusic } from './music-context';
+
 
 type PageType = 1 | 2 | 3 | 4 | 5;
 
@@ -82,6 +84,8 @@ const FloatingSparkles = ({ count = 12 }: { count?: number }) => {
 
 const Page1 = ({ onYes, onNo }: { onYes: () => void; onNo: () => void }) => {
   const [declined, setDeclined] = useState(false);
+    const { playMusic } = useMusic();
+
 
   const handleNo = () => {
     setDeclined(true);
@@ -151,11 +155,15 @@ Do you want to see something
           {!declined ? (
             <div className="flex gap-4 justify-center flex-wrap">
               <button
-                onClick={onYes}
-                className="px-8 py-3 bg-gradient-to-r from-pink-500 to-pink-600 text-white rounded-full font-semibold hover:shadow-lg hover:shadow-pink-500/50 transition-all transform hover:scale-105"
-              >
-                Yes 💖
-              </button>
+  onClick={() => {
+    playMusic();   // 🎵 START MUSIC
+    onYes();       // 👉 GO TO NEXT PAGE
+  }}
+  className="px-8 py-3 bg-gradient-to-r from-pink-500 to-pink-600 text-white rounded-full font-semibold hover:shadow-lg hover:shadow-pink-500/50 transition-all transform hover:scale-105"
+>
+  Yes 💖
+</button>
+
               <button
                 onClick={handleNo}
                 className="px-8 py-3 border border-pink-400 text-pink-300 rounded-full font-semibold hover:bg-pink-400/10 transition-all"
