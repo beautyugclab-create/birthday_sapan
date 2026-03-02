@@ -116,7 +116,7 @@ const Page1 = ({ onYes, onNo }: { onYes: () => void; onNo: () => void }) => {
          <h1 className="text-lg md:text-xl font-light text-pink-100 leading-relaxed">
 
           <>
-Heyyy <span className="text-pink-300 font-semibold">paalllllllllllllllllll 🫂</span>
+Heyyy <span className="text-pink-300 font-semibold"> 🫂</span>
 <br /><br />
 
 Okay wait 👀
@@ -260,44 +260,44 @@ const Page2 = ({ onYes, onNo }: { onYes: () => void; onNo: () => void }) => {
             Soooorryyy 😭💗
             <br /><br />
            <>
-Okay <span className="text-pink-300 font-semibold">paalllllllllllllllllll 🫂</span>
+Okay <span className="text-pink-300 font-semibold">🫂</span>
 <br /><br />
 
 I need to say this properly 🥺
 <br /><br />
 
-Your birthday was on
+..... 
 <br />
-<span className="text-pink-400 font-semibold">14th January 🎂</span>
+<span className="text-pink-400 font-semibold">...... 🎂</span>
 <br /><br />
 
 And yes…
 <br />
-I’m late 😭
+...... 😭
 <br /><br />
 
-Not because you weren’t important
+.....
 <br />
-never that 💔
+.....💔
 <br /><br />
 
-But because back then
+......
 <br />
-we weren’t <span className="italic text-purple-300">this</span> connected yet
+...<span className="italic text-purple-300">..</span> ..
 <br /><br />
 
-And I didn’t want to do
+...
 <br />
-something normal
+...
 <br />
-for someone who feels
+..
 <br />
-<span className="text-pink-400 font-semibold">special</span> now 🫶
+<span className="text-pink-400 font-semibold">...</span> .. 🫶
 <br /><br />
 
-So this…
+..
 <br />
-is me trying 💗
+... 💗
 </>
 
 
@@ -307,7 +307,7 @@ is me trying 💗
           <p className="text-base md:text-lg text-pink-200 mb-6 leading-relaxed">
            <br />
             <br />
-            in my own soft little way 🫶with extra love 🫶
+            .. 🫶.. 🫶
           </p>
 
           <div className="mb-8 pointer-events-none w-24 h-24 mx-auto">
@@ -407,59 +407,59 @@ const Page3 = ({ onContinue }: { onContinue: () => void }) => {
 
           <>
 <span className="text-pink-400 font-semibold">
-Happiest Belated Birthday
+Happiest Birthday
 </span>
 <br />
 <span className="text-pink-300 font-semibold">
-paalllllllllllllllllll 🫂🎂
+.. 🫂🎂
 </span>
 <br /><br />
 
-Some people
+.
 <br />
-take time to feel familiar
+....
 <br /><br />
 
-And some people
+//..
 <br />
-feel calm
+..
 <br />
-from the very beginning 🫶
+..
 <br /><br />
 
-You were that calm
+..
 <br /><br />
 
-From the way you talked
+..
 <br />
-the way you listened
+..
 <br />
-the way you were just…
+..
 <br />
 <span className="italic text-purple-300">good</span>
 <br /><br />
 
-You’re the one person
+..
 <br />
-I talk to every day now 💗
+.. 💗
 <br /><br />
 
-Not out of habit
+..
 <br />
-but because I <span className="text-pink-400 font-semibold">want to</span>
+.. <span className="text-pink-400 font-semibold">..</span>
 <br /><br />
 
-And in just a few days
+..
 <br />
-you became someone
+..
 <br />
-who matters to me 🫂
+..🫂
 <br /><br />
 
 That’s rare,
 <br />
 <span className="text-pink-300 font-semibold">
-paalllllllllllllllllll
+....
 </span>
 </>
 
@@ -469,7 +469,7 @@ paalllllllllllllllllll
           <p className="text-base md:text-lg text-pink-200 mb-8 leading-relaxed">
            
             <br />
-            you're someone very special to me 🫶
+            ..🫶
           </p>
 
           <div className="flex justify-center gap-2 mb-8 pointer-events-none">
@@ -559,7 +559,7 @@ const Page4 = ({ onYes, onNo }: { onYes: () => void; onNo: () => void }) => {
 Okay last thing
 <br />
 <span className="text-pink-300 font-semibold">
-paalllllllllllllllllll 🫂
+..🫂
 </span>
 <br /><br />
 
@@ -708,7 +708,7 @@ I’m really glad
 our paths crossed
 <br />
 <span className="text-pink-300 font-semibold">
-paalllllllllllllllllll 🫂
+.🫂
 </span>
 <br /><br />
 
@@ -746,7 +746,7 @@ Happy Belated Birthday
 </span>
 <br />
 <span className="text-pink-300 font-semibold">
-paalllllllllllllllllll 🎂🫂
+...🎂🫂
 </span>
 <br /><br />
 
